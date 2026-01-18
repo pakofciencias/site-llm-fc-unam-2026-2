@@ -1,0 +1,45 @@
+// Color scheme personalizado UNAM
+// Colores institucionales de la UNAM
+
+// Colores principales UNAM
+$unam-azul: #003366;
+$unam-dorado: #FFD700;
+$unam-oro: #C5A658;
+
+// Colores base
+$body-background-color: #ffffff;
+$body-text-color: #2c3e50;
+$body-heading-color: $unam-azul;
+
+// Links
+$link-color: $unam-azul;
+$link-hover-color: darken($unam-azul, 10%);
+
+// Navegación
+$sidebar-color: #f5f6fa;
+$nav-list-item-color: $unam-azul;
+$nav-list-item-hover-color: $unam-dorado;
+
+// Botones
+$btn-primary-color: $unam-azul;
+$btn-primary-hover-color: lighten($unam-azul, 5%);
+
+// Código
+$code-background-color: #f6f8fa;
+$code-border-color: $unam-oro;
+
+// Tablas
+$table-background-color: #ffffff;
+$border-color: #e1e4e8;
+
+// Search
+$search-background-color: #ffffff;
+$search-result-preview-color: $body-text-color;
+
+// Labels (etiquetas)
+$label-primary: $unam-azul;
+$label-green: #28a745;
+$label-purple: #6f42c1;
+$label-red: #dc3545;
+$label-blue: #007bff;
+$label-yellow: #ffc107;

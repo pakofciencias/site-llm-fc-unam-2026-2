@@ -1,0 +1,113 @@
+# Configuración del sitio
+title: "Introducción a LLMs - UNAM"
+description: "Proyecto I - Matemáticas Aplicadas, Grupo 6012, Semestre 2026-2"
+baseurl: "/curso-llms-2026-2"
+url: "https://franciscomath.github.io"
+
+# Tema
+remote_theme: just-the-docs/just-the-docs
+
+# Configuración del tema
+color_scheme: unam
+
+# Logo
+logo: "/assets/images/logo-ciencias-unam.png"
+
+# Búsqueda
+search_enabled: true
+search:
+  heading_level: 2
+  previews: 3
+  preview_words_before: 5
+  preview_words_after: 10
+  tokenizer_separator: /[\s/]+/
+  rel_url: true
+  button: false
+
+# Navegación
+nav_sort: case_insensitive
+nav_enabled: true
+
+# Enlaces auxiliares en el header
+aux_links:
+  "GitHub del Curso":
+    - "https://github.com/franciscomath/curso-llms-2026-2"
+  "Google Classroom":
+    - "https://classroom.google.com/c/3orn6756"
+  "Facultad de Ciencias":
+    - "http://www.fciencias.unam.mx/"
+
+# Botones de links auxiliares
+aux_links_new_tab: true
+
+# Footer
+footer_content: "© 2026 Facultad de Ciencias, UNAM. Contenido bajo licencia <a href='https://creativecommons.org/licenses/by-sa/4.0/'>CC BY-SA 4.0</a>. <br> Profesor: Francisco Pérez Carbajal | Ayudante: Christian Gustavo Martínez Ramírez"
+
+# GitHub Pages
+plugins:
+  - jekyll-remote-theme
+  - jekyll-seo-tag
+
+# Configuración de compilación
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  syntax_highlighter: rouge
+
+# Highlighting
+highlighter: rouge
+
+# Configuración de colecciones (para organizar mejor el contenido)
+collections:
+  lecturas:
+    output: true
+    permalink: /lecturas/:path/
+  proyectos:
+    output: true
+    permalink: /proyectos/:path/
+  recursos:
+    output: true
+    permalink: /recursos/:path/
+
+# Valores por defecto
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+  - scope:
+      path: "lecturas"
+    values:
+      layout: default
+      nav_order: 2
+  - scope:
+      path: "presentaciones"
+    values:
+      layout: default
+      nav_order: 3
+  - scope:
+      path: "proyectos"
+    values:
+      layout: default
+      nav_order: 4
+  - scope:
+      path: "recursos"
+    values:
+      layout: default
+      nav_order: 5
+  - scope:
+      path: "ayudantia"
+    values:
+      layout: default
+      nav_order: 6
+
+# Excluir archivos de la compilación
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/
+  - README.md
+  - LICENSE
+  - .gitignore

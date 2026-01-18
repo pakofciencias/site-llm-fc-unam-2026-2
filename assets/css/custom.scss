@@ -1,0 +1,245 @@
+---
+---
+
+// Estilos personalizados para el sitio del curso
+@import "color_schemes/unam";
+
+// Personalización del sitio
+
+// Header y título
+.site-title {
+  color: #003366 !important;
+  font-weight: 700;
+  font-size: 1.5rem !important;
+}
+
+.site-header {
+  border-bottom: 2px solid #FFD700;
+}
+
+// Navegación
+.side-bar {
+  .site-title {
+    background-color: #f5f6fa;
+  }
+}
+
+.nav-list {
+  .nav-list-item {
+    font-size: 14px;
+
+    .nav-list-link {
+      &:hover {
+        background-color: rgba(255, 215, 0, 0.1);
+      }
+    }
+  }
+}
+
+// Bloques de código
+pre.highlight,
+figure.highlight {
+  border-left: 4px solid #003366;
+  border-radius: 4px;
+  padding: 1rem;
+  margin: 1.5rem 0;
+}
+
+code {
+  background-color: #f6f8fa;
+  padding: 0.2em 0.4em;
+  border-radius: 3px;
+  font-size: 85%;
+}
+
+// Links
+a {
+  color: #003366;
+  text-decoration: none;
+
+  &:hover {
+    color: darken(#003366, 10%);
+    text-decoration: underline;
+  }
+}
+
+// Botones
+.btn-primary {
+  background-color: #003366;
+  color: #ffffff;
+
+  &:hover {
+    background-color: lighten(#003366, 5%);
+    color: #ffffff;
+  }
+}
+
+.btn-purple {
+  background-color: #6f42c1;
+  color: #ffffff;
+
+  &:hover {
+    background-color: lighten(#6f42c1, 5%);
+  }
+}
+
+// Tablas
+table {
+  margin: 1.5rem 0;
+  border-collapse: collapse;
+  width: 100%;
+
+  thead {
+    th {
+      background-color: #003366;
+      color: white;
+      padding: 0.75rem;
+      text-align: left;
+      font-weight: 600;
+    }
+  }
+
+  tbody {
+    tr {
+      &:hover {
+        background-color: #f5f5f5;
+      }
+
+      &:nth-child(even) {
+        background-color: #fafafa;
+      }
+    }
+
+    td {
+      padding: 0.75rem;
+      border-bottom: 1px solid #e1e4e8;
+    }
+  }
+}
+
+// Callouts mejorados
+.highlight {
+  background-color: rgba(255, 215, 0, 0.1);
+  border-left: 4px solid #FFD700;
+  padding: 1rem;
+  margin: 1.5rem 0;
+}
+
+.note {
+  background-color: rgba(0, 123, 255, 0.05);
+  border-left: 4px solid #007bff;
+  padding: 1rem;
+  margin: 1.5rem 0;
+}
+
+.warning {
+  background-color: rgba(255, 193, 7, 0.1);
+  border-left: 4px solid #ffc107;
+  padding: 1rem;
+  margin: 1.5rem 0;
+}
+
+// Papers destacados (custom class)
+.paper-highlight {
+  background: #f8f9fa;
+  border-left: 4px solid #FFD700;
+  border-radius: 4px;
+  padding: 1.5rem;
+  margin: 2rem 0;
+
+  h3, h4 {
+    color: #003366;
+    margin-top: 0;
+  }
+}
+
+// Labels
+.label {
+  display: inline-block;
+  padding: 0.25em 0.6em;
+  font-size: 75%;
+  font-weight: 700;
+  line-height: 1;
+  color: #fff;
+  text-align: center;
+  white-space: nowrap;
+  vertical-align: baseline;
+  border-radius: 0.25rem;
+
+  &.label-red {
+    background-color: #dc3545;
+  }
+
+  &.label-yellow {
+    background-color: #ffc107;
+    color: #000;
+  }
+
+  &.label-blue {
+    background-color: #007bff;
+  }
+
+  &.label-green {
+    background-color: #28a745;
+  }
+
+  &.label-purple {
+    background-color: #6f42c1;
+  }
+}
+
+// Footer
+.site-footer {
+  margin-top: 3rem;
+  padding: 2rem 0;
+  border-top: 2px solid #FFD700;
+  font-size: 0.85rem;
+  color: #6c757d;
+}
+
+// Responsive adjustments
+@media (max-width: 768px) {
+  .site-title {
+    font-size: 1.2rem !important;
+  }
+
+  table {
+    font-size: 0.85rem;
+
+    thead th,
+    tbody td {
+      padding: 0.5rem;
+    }
+  }
+}
+
+// Search
+.search-input {
+  border: 2px solid #003366;
+  border-radius: 4px;
+
+  &:focus {
+    outline: none;
+    border-color: #FFD700;
+    box-shadow: 0 0 0 3px rgba(255, 215, 0, 0.1);
+  }
+}
+
+// Mejoras de accesibilidad
+*:focus {
+  outline: 2px solid #FFD700;
+  outline-offset: 2px;
+}
+
+// Print styles
+@media print {
+  .side-bar,
+  .site-header,
+  .site-footer {
+    display: none;
+  }
+
+  .main-content {
+    max-width: 100%;
+  }
+}
